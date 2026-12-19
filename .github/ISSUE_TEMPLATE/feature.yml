@@ -1,0 +1,34 @@
+name: Feature request
+description: Describe a workflow that could be improved.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please include the add-on name in the title. All reports and attachments are public."
+  - type: dropdown
+    id: addon
+    attributes:
+      label: Add-on
+      options:
+        - SG Adjacent Select
+        - SG COG
+        - SG Conform
+        - SG Curve Extrude
+        - SG Flow
+        - SG JDelete
+        - SG Lattice
+        - SG Retopo
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How could the add-on help?
+    validations:
+      required: true
